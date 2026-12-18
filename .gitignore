@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+rag_workshop/data/uploads/*
+!.gitignore
+.pytest_cache/
